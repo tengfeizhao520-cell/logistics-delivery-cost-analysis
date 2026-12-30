@@ -13,7 +13,7 @@ The company delivers to small and medium supermarkets on a regional milk-run rou
  
 - Carrier cost: monthly volume x 120 CNY/m3.
 - Direct cost: vehicle rent 3,500 CNY/month + running cost 204 CNY per round trip (300 km electricity + highway toll) + driver piece-rate pay.
-- Extra trips calculated day by day from daily data: a second vehicle is needed when daily delivery points exceed 30 or daily load exceeds 5 tonnes. - Extra-trip running costs are included in direct cost.
+- Extra trips calculated day by day from daily data: a second vehicle is needed when daily delivery points exceed 30 or daily load exceeds 5 tonnes. Extra-trip running costs are included in direct cost.
 - Three driver piece-rate scenarios tested: 0.8, 0.9, and 1.0 CNY per piece.
 
 ## Key Findings
