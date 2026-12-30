@@ -1,5 +1,7 @@
 Logistics Delivery Cost Analysis
 Power BI cost analysis comparing two delivery models on 11 months of real milk-run delivery data from an anonymized logistics company in China (Jan-Nov 2026, 15,219 waybills, 143,632 pieces).
+<img width="1678" height="952" alt="scenario-comparison" src="https://github.com/user-attachments/assets/77fbfd81-d21f-4fe6-b594-dae48f66936e" />
+<img width="1672" height="956" alt="overview" src="https://github.com/user-attachments/assets/07785084-bb1a-4006-bd42-469c124305f8" />
 
 Business Question
 The company delivers to small and medium supermarkets on a regional milk-run route. Should it keep using a carrier transfer model at a fixed rate of 120 CNY per cubic metre, or switch to direct delivery with its own rented vehicle and driver?
